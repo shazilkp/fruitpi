@@ -1,0 +1,6 @@
+# Runtime dependencies for the Raspberry Pi (64-bit Raspberry Pi OS)
+ai-edge-litert>=2.3.0
+numpy
+pillow
+opencv-python-headless
+flask

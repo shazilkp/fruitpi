@@ -1,0 +1,6 @@
+# Colab / desktop training dependencies (see colab_fruit_pipeline.ipynb)
+tensorflow>=2.16
+tf-keras
+tensorflow-model-optimization
+numpy
+pillow

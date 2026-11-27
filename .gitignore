@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Local artefacts
+*.npz
+prototypes.npz
+*.log
+logs/
+app.log
+
+# Datasets and captures (not redistributed)
+data/
+data_ssm*/
+data_studio*/
+fruit_test/
+real_out_*/
+cam_test/
+fewshot/
+shots/
+*.zip
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
